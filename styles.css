@@ -1,0 +1,40 @@
+
+
+#move{
+    background-color:rgb(97, 97, 3);
+    color: rgb(41, 32, 32);
+    border-radius: 40px;
+    box-shadow: 20px 20px 60px green;
+    padding: 20px;
+}
+
+#move:hover{
+    background-color:rgb(12, 12, 10);
+    color: rgb(209, 149, 149);
+    box-shadow: 20px 20px 60px yellowgreen;
+
+}
+
+body{
+    background-color: dimgrey;
+
+}
+
+#img{
+    border-radius: 10px;
+}
+
+#img:hover{
+    transition: 3s;
+    transform: rotate3d(1,1,1, 360deg);
+
+
+}
+.text-center{
+    color: brown;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 20px 20px 60px red;
+}
